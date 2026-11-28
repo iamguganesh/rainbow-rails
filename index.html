@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Color Track Switch</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div id="wrap"><canvas id="c"></canvas>
+<div id="menu" class="ov"><h1>🚂 Color Track<br>Switch</h1>
+<p>Tap the arrow or a color to steer the train!<br>Match the train color to its station!</p>
+<p class="best">Best: <b id="mbest">0</b></p><p id="mrank"></p>
+<button id="play">▶ PLAY</button><button class="snd" id="snd1">🔊 Sound ON</button></div>
+<div id="pause" class="ov hide"><h1>Paused</h1><button id="resume">▶ RESUME</button><button class="snd" id="snd2">🔊 Sound ON</button></div>
+<div id="over" class="ov hide"><h1 id="otitle">Oops!</h1>
+<p class="stats">Score <b id="oscore">0</b><br>Best <b id="obest">0</b><br>Trains <b id="otr">0</b> · Combo <b id="ocombo">0</b> · Missions <b id="omis">0</b></p>
+<p id="omsg"></p><p id="orank"></p><div class="bar"><i id="obar"></i></div>
+<button id="again">↻ PLAY AGAIN</button></div></div>
+<script src="js/platform.js"></script><script src="js/audio.js"></script><script src="js/track.js"></script>
+<script src="js/game.js"></script><script src="js/render.js"></script><script src="js/main.js"></script></body></html>
