@@ -31,6 +31,7 @@ cv.addEventListener('pointerdown',e=>{e.preventDefault();A.init();const r=cv.get
 addEventListener('keydown',e=>{if(e.code==='Enter'){if(S.state==='menu'||S.state==='over')start();}
  else if(e.code==='Space'){e.preventDefault();S.state==='play'?pause():resume();}
  else if(e.key>='1'&&e.key<='9')selectSlot(+e.key-1);});
+document.addEventListener('touchend',()=>A.init()); // iOS: resume audio after interruptions (needs a touchend gesture)
 document.addEventListener('touchmove',e=>e.preventDefault(),{passive:false}); // no scrolling / pull-to-refresh on phones
 document.addEventListener('contextmenu',e=>e.preventDefault());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});

@@ -2,7 +2,7 @@
 // Tiny Web Audio synth - no audio files.
 const A={ctx:null,muted:false,
  init(){if(!this.ctx){try{this.ctx=new(window.AudioContext||window.webkitAudioContext)();}catch(e){}}
-  if(this.ctx&&this.ctx.state==='suspended')this.ctx.resume();},
+  if(this.ctx&&this.ctx.state!=='running')this.ctx.resume();},
  tone(f,d,type,v,f2,delay){if(this.muted||!this.ctx)return;const c=this.ctx,t=c.currentTime+(delay||0),o=c.createOscillator(),g=c.createGain();
   o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);
   g.gain.setValueAtTime(v||.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+d);},
