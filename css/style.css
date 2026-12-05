@@ -11,3 +11,5 @@ button:active{transform:translateY(.15em);box-shadow:0 .05em 0 #c96f00}
 button.snd{background:#4cc9f0;box-shadow:0 .2em 0 #2a8fb5;font-size:1em}
 .bar{width:70%;height:.9em;background:rgba(255,255,255,.65);border-radius:1em;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd400,#ff9f1c);border-radius:1em}
 #mrank,#orank{color:#fff;text-shadow:0 .08em .15em rgba(0,60,120,.5)}
+.logo{width:4.6em;height:4.6em;border-radius:50%;box-shadow:0 .15em .5em rgba(0,0,40,.45);margin-bottom:-.2em}
+.by{margin:0;font-size:.85em;letter-spacing:.12em;color:#fff;text-shadow:0 .08em .15em rgba(0,60,120,.6)}
